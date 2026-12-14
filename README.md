@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Giữ chân tuần kế tiếp toàn app còn XÁM; riêng tuần đầu, đợt 3 chỉ giữ được 49% so với 55% và 58% ở hai đợt trước.
+- Luật chạy đầu tiên: Chưa luật nào đủ dữ liệu; ưu tiên kiểm Luật 1 ngay khi có sổ đối soát đầy đủ để xác định G2 có vượt 6 tháng hay không.
+- Tôi sẽ KHÔNG: Mua thêm lượt cài để bù doanh thu nếu thời gian hoàn vốn vượt 6 tháng.

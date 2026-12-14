@@ -1,49 +1,39 @@
-# Trạm 4 · Luật xử lý
+# Trạm 4 · Keeply — quyết định khi đèn đỏ
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Chủ chỉ số báo vào kênh vận hành trong ngày chốt số. Kỹ sư đọc L2 hằng ngày, PM đọc L1/L3 mỗi thứ Hai, cả đội đối soát tháng vào ngày làm việc đầu kỳ sau. Nếu nhiều luật cùng đủ điều kiện tại một thời điểm, chạy theo thứ tự dưới đây: chặn chi thêm trước, rồi xử lý nguyên nhân. Không suy đủ mẫu từ tỷ lệ phần trăm.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · G2 ⏹
+- NẾU: G2 > 6 tháng
+- TRONG: 1 tháng đã chốt cả chi phí AI và CAC quảng cáo
+- THÌ: Đóng băng tăng ngân sách quảng cáo ngay trong ngày; tài chính tách phần vượt do CAC và do phí AI trước buổi họp kế tiếp.
+- KHÔNG THÌ: Không mua thêm lượt cài để lấy doanh thu khách mới bù thời gian hoàn vốn kéo dài.
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 2 · O2 ⏹
+- NẾU: O2 > 95.000đ/người/tháng
+- TRONG: 1 kỳ hóa đơn tháng đã đóng
+- THÌ: Dừng cấp thêm lượt tạo lại miễn phí ngoài cam kết; kỹ sư tách chi phí thử lại do lỗi khỏi yêu cầu chủ động trong 24 giờ.
+- KHÔNG THÌ: Không khóa tài khoản dùng nặng hoặc cắt quyền lợi đã bán chỉ để kéo trung bình xuống.
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · G1 ⏹
+- NẾU: G1 > 5,63%
+- TRONG: 1 tháng trọn vẹn
+- VÀ: Có ít nhất 100 thuê bao đầu tháng để một lần mất khách không làm tỷ lệ nhảy quá 1 điểm phần trăm.
+- THÌ: Dừng mở rộng chiến dịch thu hút khách; PM tách lỗi thanh toán và mời 5 khách tự hủy phỏng vấn trong tuần.
+- KHÔNG THÌ: Không giảm giá đại trà cho mọi thuê bao trước khi biết lý do rời đi.
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · L2
+- NẾU: L2 > 95.000đ/người/30 ngày
+- TRONG: 2 cửa sổ 7 ngày liên tiếp không chồng lấn
+- VÀ: Mỗi cửa sổ có ít nhất 10 ID nhóm nặng để một ID không chiếm quá 10% số người.
+- THÌ: Trích 10 chuỗi yêu cầu đắt nhất theo mã công việc và thử khử lần gọi trùng trên bản thử nghiệm trong 24 giờ.
+- KHÔNG THÌ: Không hạ chất lượng mô hình cho toàn bộ khách chỉ vì một nhóm tốn phí.
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
-
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · O1
+- NẾU: O1 > 29.000đ/người/tháng
+- TRONG: 1 tháng đã đối soát hóa đơn
+- THÌ: Tách chi phí nhận giọng nói và tóm tắt theo phút; kỹ sư thử bỏ đoạn im lặng trên dữ liệu mẫu ngay thứ Hai.
+- KHÔNG THÌ: Không chuyển phí của khách trả tiền sang nhóm miễn phí để báo cáo đạt trần.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi tăng L1 bằng nhắc lịch họp, O1 không được vượt 29.000đ/người/tháng. Vượt thì không công nhận thắng và rút thử nghiệm; thiếu số thì chưa nhân rộng.
